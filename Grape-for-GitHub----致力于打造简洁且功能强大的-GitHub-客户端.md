@@ -43,13 +43,13 @@
 | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/issue-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/issue-4.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/issue-3.png) |
 | :-- | :-- | :-- |
 
-# 开发者
+## 开发者
 
 使用 **Grape** 你可以很方便的浏览开发者的以下这些信息
 
 - 开发者的公共仓库(个人的会包括私有仓库)、所有粉丝、关注的人、组织(Organizations)
 - 星标仓库、Gists、已读和未读通知(仅限自己)、所有事件
-- 贡献图(Contributions)
+- 最近一年的贡献图以及历年的贡献图
 - 个人信息：公司、位置、博客
 
 同时你可以和用户做以下这些交互
@@ -57,6 +57,19 @@
 - 修改个人信息(仅限自己)
 - 关注开发者和取消关注开发者
 
-# Search
+| ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/user-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/user-2.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/user-3.png) |
+| :-- | :-- | :-- |
+
+## 搜索
+
+**Grape** 有非常强大的搜索功能。你可以选择搜索仓库或开发者，每个都支持设置好几种搜索条件。比如搜索仓库时，你可以设置仓库的开发语言、星标数范围、结果排序方式等作为搜索条件。
+
+| ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/search-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/search-2.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/search-3.png) |
+| :-- | :-- | :-- |
 
 
+## 总结
+
+**Grape** 是一个非常强大的 GitHub 客户端。它的功能远远不止上面提到那些，它还有很多有用、有趣的功能，比如「私有仓库不可见模式」登录、创建或者修改 Gist、多账号系统、多种主题、URL Schemes 等等。希望感兴趣的朋友，可以去 AppStore 下载体验。
+
+👉 下载地址：https://itunes.apple.com/app/apple-store/id1371929193?mt=8
