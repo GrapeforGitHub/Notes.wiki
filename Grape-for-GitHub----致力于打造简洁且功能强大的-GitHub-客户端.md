@@ -6,7 +6,7 @@
 
 这个页面会展示你的好友的一些动态信息，比如你关注的人星标(Star)了哪些仓库。还有你观察(Watch)的仓库的一些信息，比如某人创建了一个 Issue，或者某人在 Issue 中写了评论等等。你可以非常及时的看到你关注的人和你关注的仓库的一些信息，非常有用。
 
-| ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/news-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/news-3.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/news-2.png) |
+| ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/news-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/news-2.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/news-4.png) |
 | :-- | :-- | :-- |
 
 ## 仓库和开发者排名
