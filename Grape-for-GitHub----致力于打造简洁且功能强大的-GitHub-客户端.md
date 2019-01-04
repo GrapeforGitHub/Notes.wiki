@@ -32,8 +32,7 @@
 - Fork 仓库
 - 分享仓库
 
-| ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/repo-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/repo-2.png) |
-![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/repo-4.png) |
+| ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/repo-1.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/repo-2.png) | ![](https://raw.githubusercontent.com/GrapeforGitHub/Notes/master/Resources/repo-4.png) |
 | :-- | :-- | :-- |
 
 # Issue
